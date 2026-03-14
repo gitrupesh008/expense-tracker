@@ -10,8 +10,7 @@ def show_menu():
     print("4. Delete Expense")
     print("5. Total Spending")
     print("6. Spending by Category")
-    print("7. Monthly Analytics")
-    print("8. Exit")
+    print("7. Exit")
 
 
 def print_table(expenses):
@@ -98,17 +97,8 @@ def main():
             for cat, amt in data.items():
                 print(f"{cat} | ₹{amt}")
 
+
         elif choice == "7":
-
-            data = tracker.get_monthly_analytics()
-
-            print("\nMonth | Amount")
-            print("-" * 25)
-
-            for month, amt in data.items():
-                print(f"{month} | ₹{amt}")
-
-        elif choice == "8":
 
             print("Goodbye 👋")
             break

@@ -63,20 +63,3 @@ class ExpenseTracker:
 
     from datetime import datetime
 
-def get_monthly_analytics(self):
-
-    monthly = {}
-
-    for exp in self.expenses:
-
-        date = exp.get("date")
-
-        # If date does not exist, assign today's date
-        if not date:
-            date = datetime.today().strftime("%Y-%m-%d")
-
-        month = date[:7]
-
-        monthly[month] = monthly.get(month, 0) + exp["amount"]
-
-    return monthly
